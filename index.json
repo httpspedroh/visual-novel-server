@@ -1,0 +1,17 @@
+{
+  "title": "Minha Mini Visual Novel",
+  "scenes": [
+    {
+      "text": "Início: Num dia chuvoso, Alex encontra uma carta misteriosa...",
+      "image": "inicio.png"
+    },
+    {
+      "text": "Meio: Seguindo as pistas, Alex chega a uma antiga estação abandonada.",
+      "image": "meio.png"
+    },
+    {
+      "text": "Fim: O mistério é revelado — não era sobre a carta, e sim sobre quem a enviou.",
+      "image": "fim.png"
+    }
+  ]
+}
